@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293821846414",
+    "project_id": "fir-products-f05c7",
+    "storage_bucket": "fir-products-f05c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293821846414:android:3771a4ce89da5f22e38adf",
+        "android_client_info": {
+          "package_name": "com.example.homework3_salome_kvitchidze"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm1CORVnSjfiWgXR9YIxFeSu3s7KFMf7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
